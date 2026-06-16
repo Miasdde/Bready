@@ -1,0 +1,218 @@
+:root{
+	--menu-hover:#cd9b33;
+	--color-general:#666;
+	--color-titulos:#000;
+	--fondo-footer:#22202e;
+	--color-footer:#ccc;
+}
+
+body{
+	font-size:14px;
+	font-family:'Lora', serif;
+	color:var(--color-general);
+}
+h1,h2,h3,h4,h5,h6{
+	color:var(--color-titulos);
+}
+
+.titulo-script{
+	font-family:'Kaushan Script', cursive;
+}
+
+header{
+	background-color: #fff;
+	padding: 5px 0;
+	box-shadow: 0px 0px 5px 10px #f2f2f2;
+}
+
+
+#hero-carousel{
+	padding:0 0 30px;
+	background-color:#fff;
+}
+
+#hero-carousel .carousel-item{
+	position:relative;
+	text-align:center;
+	min-height:480px;
+}
+
+#hero-carousel .carousel-item img{
+	position:static;
+	display:block;
+	width:60%;
+	max-width:850px;
+	max-height:360px;
+	object-fit:contain;
+	margin:40px auto 0;
+	min-height:0;
+}
+
+#hero-carousel .btn-primary{
+	position:absolute;
+	left:46%;
+	bottom:20px;
+	width:170px;
+	background-color:transparent;
+	border:1px solid var(--menu-hover);
+	color:var(--menu-hover);
+	border-radius:30px;
+	padding:10px 0;
+	font-size:11px;
+	font-weight:700;
+	text-transform:uppercase;
+}
+
+#hero-carousel .btn-primary:hover{
+	background-color:var(--menu-hover);
+	border-color:var(--menu-hover);
+	color:#fff;
+}
+
+#hero-carousel .carousel-control-prev,
+#hero-carousel .carousel-control-next{
+	width:45px;
+	height:45px;
+	background-color:#000;
+	top:50%;
+	opacity:1;
+}
+
+#hero-carousel .carousel-control-prev{
+	left:15px;
+}
+
+#hero-carousel .carousel-control-next{
+	right:15px;
+}
+
+#hero-carousel .carousel-control-prev-icon,
+#hero-carousel .carousel-control-next-icon{
+	width:20px;
+	height:20px;
+}
+
+#hero-carousel .carousel-indicators{
+	display:none;
+}
+
+
+
+#delicieux{
+	padding:40px 0 80px;
+	background-color:#fff;
+	text-align:center;
+}
+
+#delicieux .titulo-script{
+	font-size:48px;
+	margin-bottom:10px;
+}
+
+#delicieux h4{
+	font-size:18px;
+	font-weight:400;
+	margin-bottom:15px;
+}
+
+.icon-wheat{
+	width:60px;
+	margin-bottom:60px;
+}
+
+.award-img{
+	width:120px;
+	margin-bottom:30px;
+}
+
+#delicieux h3{
+	font-size:18px;
+	font-weight:700;
+	margin-bottom:8px;
+}
+
+#delicieux h5{
+	font-size:18px;
+	font-weight:700;
+	font-style:italic;
+	margin-bottom:25px;
+}
+
+#delicieux p{
+	max-width:280px;
+	margin:0 auto;
+	line-height:1.7;
+}
+
+#intro-bakery{
+	padding:80px 0;
+	background-color:#fff;
+}
+
+#intro-bakery h3{
+	font-size:20px;
+	line-height:1.6;
+	font-weight:400;
+	margin-bottom:30px;
+}
+
+#intro-bakery p{
+	font-size:15px;
+	color:#999;
+	margin-bottom:20px;
+}
+
+#intro-bakery .firma{
+	width:140px;
+}
+#contact-info{
+	background-color:var(--fondo-footer);
+	color:var(--color-footer);
+	padding:80px 0;
+}
+
+#contact-info h3{
+	color:#fff;
+	font-weight:700;
+	margin-bottom:20px;
+}
+
+#contact-info p{
+	color:var(--color-footer);
+	line-height:1.8;
+}
+
+.footer-logo{
+	width:180px;
+	margin-bottom:25px;
+}
+
+.social-icons{
+	margin-top:20px;
+}
+
+.social-icons i{
+	width:30px;
+	height:30px;
+	line-height:30px;
+	border-radius:50%;
+	background:#ccc;
+	color:#22202e;
+	margin:0 4px;
+}
+
+.payment-icons{
+	margin-top:25px;
+}
+
+.payment-icons img{
+	height:35px;
+	margin:0 5px;
+}
+footer #copyright{
+	background-color: #000;
+	color: #fff;
+	padding: 20px 0;
+	text-align: center;
+}
+
